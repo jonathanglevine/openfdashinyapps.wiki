@@ -1,4 +1,3 @@
-##Links to Apps
 ###Drug Apps
 <a href="http://openfda.shinyapps.io/dash/" target="_blank"><b>Dashboard-</b> Overview of reports for a drug</a><br>
 
